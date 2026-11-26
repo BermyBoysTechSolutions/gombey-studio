@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "id": "z-image-turbo-4bit-mflux",
+      "name": "Z-Image Turbo · 4-bit",
+      "location": "~/GombeyStudio/Image-Gen/models/z-image-turbo-4bit",
+      "backend": "mflux-z-image-turbo",
+      "baseModel": "z-image-turbo",
+      "quantization": "4-bit",
+      "features": {
+        "negativePrompt": false,
+        "imageToImage": true,
+        "seed": true,
+        "lowMemoryMode": true,
+        "steps": true,
+        "dimensions": true
+      }
+    },
+    {
+      "id": "qwen-image-2-1-turbo-q4-uncensored",
+      "name": "Qwen-Image 2.1 Turbo · Q4 · Uncensored LoRA",
+      "location": "~/GombeyStudio/Image-Gen/models/qwen-image-2-1-turbo-mflux-q4",
+      "backend": "mflux-qwen-image-2.1",
+      "baseModel": "qwen-image-2.1-turbo",
+      "quantization": "MFLUX Q4",
+      "loraPath": "~/GombeyStudio/Image-Gen/models/qwen-image-2-1-turbo-mflux-q4/lora/qwen-image-2.1-uncensored-lora.safetensors",
+      "loraScale": 1.0,
+      "features": {
+        "negativePrompt": false,
+        "imageToImage": true,
+        "seed": true,
+        "lowMemoryMode": true,
+        "steps": true,
+        "dimensions": true
+      }
+    }
+  ]
+}

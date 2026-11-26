@@ -1,0 +1,414 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04CF061856710B13FE2C2F25 /* Inter-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 81D55419FA4D989879DDED84 /* Inter-OFL.txt */; };
+		114C28341742FF35422DBBEE /* BrandStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F34C3655C617390C58B1163 /* BrandStyle.swift */; };
+		1452D3E45AB4E713790108EF /* Inter-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B82A980062630F093A5906B7 /* Inter-Variable.ttf */; };
+		1B3B23D5B3D0A6351AAA48B9 /* StudioPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A83E9634936FA1A0548EF74 /* StudioPaths.swift */; };
+		317B09478015A1758DEAD7A0 /* StudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD131C7E20531046360DAD2B /* StudioViewModel.swift */; };
+		58944109905D6F1DDFD39362 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3A677C06C93E80D885B8035 /* Assets.xcassets */; };
+		70BAA2BC976ABBCB950C10A3 /* Outfit-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7BBD55EC45843895AED76F5B /* Outfit-OFL.txt */; };
+		7F65932CE2621A2AC04E8A56 /* MFluxRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C40CFA18EF772B8EF82AF68 /* MFluxRunner.swift */; };
+		97FAD179ACAC8F62F62F71A6 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1F3D5C86817E4878EF1A9016 /* AppIcon.icns */; };
+		9B2229A8CFECE88E29AF9637 /* StudioModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C327E556A554E40A64BCC4C /* StudioModels.swift */; };
+		A2885DA919F0F47E1BD81190 /* GombeyStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DF1F32FFE8438B5FE81535 /* GombeyStudioApp.swift */; };
+		D1E70B59B28839A2B8974BC2 /* DefaultModelRegistry.json in Resources */ = {isa = PBXBuildFile; fileRef = 3DE0DE93BFB2A10BB15E42A3 /* DefaultModelRegistry.json */; };
+		E75961A1F07B019AA78E11D9 /* Outfit-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1261662506B87D27DC56832C /* Outfit-Variable.ttf */; };
+		E8F309D74A2E7F17A3492D70 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD08B81A3FECBFD304A3674 /* ContentView.swift */; };
+		ED4BE2F969A0924FF2D7F6A9 /* GombeyProductIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = BBEDB8C5B7C9A464FF5EF294 /* GombeyProductIcon.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C327E556A554E40A64BCC4C /* StudioModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioModels.swift; sourceTree = "<group>"; };
+		1261662506B87D27DC56832C /* Outfit-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Outfit-Variable.ttf"; sourceTree = "<group>"; };
+		1F3D5C86817E4878EF1A9016 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		3DE0DE93BFB2A10BB15E42A3 /* DefaultModelRegistry.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = DefaultModelRegistry.json; sourceTree = "<group>"; };
+		3F34C3655C617390C58B1163 /* BrandStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandStyle.swift; sourceTree = "<group>"; };
+		42DF1F32FFE8438B5FE81535 /* GombeyStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GombeyStudioApp.swift; sourceTree = "<group>"; };
+		4A83E9634936FA1A0548EF74 /* StudioPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioPaths.swift; sourceTree = "<group>"; };
+		6C40CFA18EF772B8EF82AF68 /* MFluxRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MFluxRunner.swift; sourceTree = "<group>"; };
+		7BBD55EC45843895AED76F5B /* Outfit-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Outfit-OFL.txt"; sourceTree = "<group>"; };
+		81D55419FA4D989879DDED84 /* Inter-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Inter-OFL.txt"; sourceTree = "<group>"; };
+		B3A677C06C93E80D885B8035 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B82A980062630F093A5906B7 /* Inter-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Variable.ttf"; sourceTree = "<group>"; };
+		BBEDB8C5B7C9A464FF5EF294 /* GombeyProductIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = GombeyProductIcon.png; sourceTree = "<group>"; };
+		DD131C7E20531046360DAD2B /* StudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioViewModel.swift; sourceTree = "<group>"; };
+		F2A37AACCF429C62850F6CD3 /* GombeyStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GombeyStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAD08B81A3FECBFD304A3674 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04DA20DCF5094D02DFFF7842 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3F34C3655C617390C58B1163 /* BrandStyle.swift */,
+				FAD08B81A3FECBFD304A3674 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		61CBE35C6AEACB9EAF40265F = {
+			isa = PBXGroup;
+			children = (
+				908F648E01EDD19CC4F8706F /* Resources */,
+				764DFF71CE27EF8521AFDB7C /* Sources */,
+				BF337A838AC873C7BD07ADF1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		764DFF71CE27EF8521AFDB7C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D7F1844814787FFB3E9C6CD0 /* App */,
+				A7BE2FFF6103BE6D38B76272 /* Models */,
+				8370E8CFB0D77BBE935D2495 /* Services */,
+				DBEAA73E18F3249F54CA94F6 /* ViewModels */,
+				04DA20DCF5094D02DFFF7842 /* Views */,
+				B3A677C06C93E80D885B8035 /* Assets.xcassets */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		8370E8CFB0D77BBE935D2495 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6C40CFA18EF772B8EF82AF68 /* MFluxRunner.swift */,
+				4A83E9634936FA1A0548EF74 /* StudioPaths.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		908F648E01EDD19CC4F8706F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1F3D5C86817E4878EF1A9016 /* AppIcon.icns */,
+				3DE0DE93BFB2A10BB15E42A3 /* DefaultModelRegistry.json */,
+				BBEDB8C5B7C9A464FF5EF294 /* GombeyProductIcon.png */,
+				81D55419FA4D989879DDED84 /* Inter-OFL.txt */,
+				B82A980062630F093A5906B7 /* Inter-Variable.ttf */,
+				7BBD55EC45843895AED76F5B /* Outfit-OFL.txt */,
+				1261662506B87D27DC56832C /* Outfit-Variable.ttf */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A7BE2FFF6103BE6D38B76272 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0C327E556A554E40A64BCC4C /* StudioModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BF337A838AC873C7BD07ADF1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F2A37AACCF429C62850F6CD3 /* GombeyStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D7F1844814787FFB3E9C6CD0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				42DF1F32FFE8438B5FE81535 /* GombeyStudioApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DBEAA73E18F3249F54CA94F6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DD131C7E20531046360DAD2B /* StudioViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8F6F35995B0FDBA28CEA0CE0 /* GombeyStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1E2EF51E70D6AC6DBC441A1 /* Build configuration list for PBXNativeTarget "GombeyStudio" */;
+			buildPhases = (
+				5A7FE4D183BF340D868286B6 /* Sources */,
+				0DB8D350901322E9E53D6225 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GombeyStudio;
+			packageProductDependencies = (
+			);
+			productName = GombeyStudio;
+			productReference = F2A37AACCF429C62850F6CD3 /* GombeyStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F64C2D46290472032817F889 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8F6F35995B0FDBA28CEA0CE0 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 5CA862B84CEE1A35531960CA /* Build configuration list for PBXProject "GombeyStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 61CBE35C6AEACB9EAF40265F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BF337A838AC873C7BD07ADF1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8F6F35995B0FDBA28CEA0CE0 /* GombeyStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0DB8D350901322E9E53D6225 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97FAD179ACAC8F62F62F71A6 /* AppIcon.icns in Resources */,
+				58944109905D6F1DDFD39362 /* Assets.xcassets in Resources */,
+				D1E70B59B28839A2B8974BC2 /* DefaultModelRegistry.json in Resources */,
+				ED4BE2F969A0924FF2D7F6A9 /* GombeyProductIcon.png in Resources */,
+				04CF061856710B13FE2C2F25 /* Inter-OFL.txt in Resources */,
+				1452D3E45AB4E713790108EF /* Inter-Variable.ttf in Resources */,
+				70BAA2BC976ABBCB950C10A3 /* Outfit-OFL.txt in Resources */,
+				E75961A1F07B019AA78E11D9 /* Outfit-Variable.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A7FE4D183BF340D868286B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				114C28341742FF35422DBBEE /* BrandStyle.swift in Sources */,
+				E8F309D74A2E7F17A3492D70 /* ContentView.swift in Sources */,
+				A2885DA919F0F47E1BD81190 /* GombeyStudioApp.swift in Sources */,
+				7F65932CE2621A2AC04E8A56 /* MFluxRunner.swift in Sources */,
+				9B2229A8CFECE88E29AF9637 /* StudioModels.swift in Sources */,
+				1B3B23D5B3D0A6351AAA48B9 /* StudioPaths.swift in Sources */,
+				317B09478015A1758DEAD7A0 /* StudioViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		33660F040A1E1F556CF1533A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7A28F758F3CC117B84BFA7F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Gombey Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gombeytech.GombeyStudio;
+				PRODUCT_MODULE_NAME = GombeyStudio;
+				PRODUCT_NAME = "Gombey Studio";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9211832C7B159B7EE3D348CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		DBDF60D340D3FAEE02AB964C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Gombey Studio";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gombeytech.GombeyStudio;
+				PRODUCT_MODULE_NAME = GombeyStudio;
+				PRODUCT_NAME = "Gombey Studio";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5CA862B84CEE1A35531960CA /* Build configuration list for PBXProject "GombeyStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9211832C7B159B7EE3D348CC /* Debug */,
+				33660F040A1E1F556CF1533A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1E2EF51E70D6AC6DBC441A1 /* Build configuration list for PBXNativeTarget "GombeyStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A28F758F3CC117B84BFA7F6 /* Debug */,
+				DBDF60D340D3FAEE02AB964C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F64C2D46290472032817F889 /* Project object */;
+}

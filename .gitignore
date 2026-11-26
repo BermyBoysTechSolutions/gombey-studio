@@ -1,0 +1,15 @@
+.build/
+DerivedData/
+.DS_Store
+*.xcuserstate
+.swiftpm/
+xcuserdata/
+.env
+.env.*
+models/
+generated/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.mlmodelc/

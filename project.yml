@@ -1,0 +1,39 @@
+name: GombeyStudio
+options:
+  bundleIdPrefix: com.gombeytech
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+schemes:
+  GombeyStudio:
+    build:
+      targets:
+        GombeyStudio: all
+targets:
+  GombeyStudio:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      - path: Resources
+        buildPhase: resources
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gombeytech.GombeyStudio
+        PRODUCT_NAME: Gombey Studio
+        PRODUCT_MODULE_NAME: GombeyStudio
+        INFOPLIST_KEY_CFBundleDisplayName: Gombey Studio
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.graphics-design
+        INFOPLIST_FILE: Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_APP_SANDBOX: NO
+        SWIFT_VERSION: "6.0"
