@@ -17,6 +17,12 @@ The bundled Inter and Outfit fonts are licensed under the SIL Open Font License
 MFLUX is an external dependency and is not included in this repository. It is
 distributed under the MIT License by its maintainers: <https://github.com/mflux-community/mflux>.
 
+## Windows inference runtime
+
+The Windows preview can launch `stable-diffusion.cpp`, which is an external
+dependency and is not included in this repository. It is distributed under the
+MIT License by its maintainers: <https://github.com/leejet/stable-diffusion.cpp>.
+
 ## Model weights
 
 Model weights and LoRAs are not included in this repository. Download them from

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GombeyStudio.Windows</AssemblyName>
+    <RootNamespace>GombeyStudio.Windows</RootNamespace>
+    <ApplicationIcon>Assets\GombeyStudio.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\GombeyProductIcon.png" />
+    <Resource Include="Assets\GombeyStudio.ico" />
+  </ItemGroup>
+</Project>

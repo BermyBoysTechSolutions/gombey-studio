@@ -2,6 +2,8 @@
 
 Gombey Studio is a native SwiftUI app for running image generation locally on Apple silicon Macs. It launches MFLUX from a local Python environment and reads model weights from disk. The app does not include or download model weights.
 
+An early Windows desktop client for Z-Image Turbo is available in [`windows/`](windows/README.md). It uses `stable-diffusion.cpp` and supports a quantized 4 GB NVIDIA setup. The Windows app is a separate preview; the Mac app and its MFLUX backend remain unchanged.
+
 ## Requirements
 
 - Apple silicon Mac running macOS 14 or later

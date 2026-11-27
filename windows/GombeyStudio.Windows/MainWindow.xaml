@@ -1,0 +1,141 @@
+<Window x:Class="GombeyStudio.Windows.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gombey Studio" Height="800" Width="1240"
+        MinHeight="700" MinWidth="1000"
+        Background="{StaticResource Navy}" Foreground="{StaticResource Text}"
+        Icon="/GombeyStudio.Windows;component/Assets/GombeyStudio.ico"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="420" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="{StaticResource Panel}" BorderBrush="{StaticResource Border}" BorderThickness="0,0,1,0">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="22,20,22,18">
+                    <Image Source="/GombeyStudio.Windows;component/Assets/GombeyProductIcon.png"
+                           Width="42" Height="42" Stretch="UniformToFill" />
+                    <StackPanel Margin="12,2,0,0" VerticalAlignment="Center">
+                        <TextBlock Text="Gombey Studio" FontSize="20" FontWeight="SemiBold" />
+                        <TextBlock Text="WINDOWS PREVIEW · LOCAL GENERATION" Foreground="{StaticResource Muted}" FontSize="9" Margin="0,3,0,0" />
+                    </StackPanel>
+                </StackPanel>
+                <Border DockPanel.Dock="Top" Height="1" Background="{StaticResource Border}" />
+
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="22,18,22,22">
+                        <TextBlock Text="PROMPT" Style="{StaticResource SectionLabel}" />
+                        <TextBox x:Name="PromptBox" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                                 MinHeight="104" MaxHeight="160" Margin="0,8,0,18"
+                                 ToolTip="Describe the image to generate." />
+
+                        <TextBlock Text="Z-IMAGE TURBO MODEL FILES" Style="{StaticResource SectionLabel}" />
+                        <TextBlock Text="For a 4 GB GPU, start with the Q3_K diffusion file. Keep all three weights together on your SSD."
+                                   Foreground="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap" Margin="0,6,0,10" />
+
+                        <TextBlock Text="DIFFUSION GGUF · Q3_K OR Q4_0" Style="{StaticResource SectionLabel}" Margin="0,0,0,5" />
+                        <DockPanel Margin="0,0,0,10">
+                            <Button DockPanel.Dock="Right" Content="Browse" Style="{StaticResource QuietButton}" Click="BrowseDiffusion_Click" Margin="8,0,0,0" />
+                            <TextBox x:Name="DiffusionModelBox" FontSize="11" />
+                        </DockPanel>
+
+                        <TextBlock Text="QWEN 3 TEXT ENCODER · Q4_K_M" Style="{StaticResource SectionLabel}" Margin="0,0,0,5" />
+                        <DockPanel Margin="0,0,0,10">
+                            <Button DockPanel.Dock="Right" Content="Browse" Style="{StaticResource QuietButton}" Click="BrowseTextEncoder_Click" Margin="8,0,0,0" />
+                            <TextBox x:Name="TextEncoderBox" FontSize="11" />
+                        </DockPanel>
+
+                        <TextBlock Text="VAE · AE.SAFETENSORS" Style="{StaticResource SectionLabel}" Margin="0,0,0,5" />
+                        <DockPanel Margin="0,0,0,15">
+                            <Button DockPanel.Dock="Right" Content="Browse" Style="{StaticResource QuietButton}" Click="BrowseVae_Click" Margin="8,0,0,0" />
+                            <TextBox x:Name="VaeBox" FontSize="11" />
+                        </DockPanel>
+
+                        <TextBlock Text="STABLE-DIFFUSION.CPP CUDA RUNTIME" Style="{StaticResource SectionLabel}" Margin="0,0,0,5" />
+                        <DockPanel Margin="0,0,0,17">
+                            <Button DockPanel.Dock="Right" Content="Browse" Style="{StaticResource QuietButton}" Click="BrowseRuntime_Click" Margin="8,0,0,0" />
+                            <TextBox x:Name="RuntimeBox" FontSize="11" />
+                        </DockPanel>
+
+                        <TextBlock Text="IMAGE SETTINGS" Style="{StaticResource SectionLabel}" />
+                        <UniformGrid Columns="2" Rows="2" Margin="0,8,0,15">
+                            <StackPanel Margin="0,0,8,8">
+                                <TextBlock Text="WIDTH" Foreground="{StaticResource Muted}" FontSize="10" Margin="0,0,0,4" />
+                                <TextBox x:Name="WidthBox" Text="512" />
+                            </StackPanel>
+                            <StackPanel Margin="8,0,0,8">
+                                <TextBlock Text="HEIGHT" Foreground="{StaticResource Muted}" FontSize="10" Margin="0,0,0,4" />
+                                <TextBox x:Name="HeightBox" Text="512" />
+                            </StackPanel>
+                            <StackPanel Margin="0,0,8,0">
+                                <TextBlock Text="STEPS" Foreground="{StaticResource Muted}" FontSize="10" Margin="0,0,0,4" />
+                                <TextBox x:Name="StepsBox" Text="9" />
+                            </StackPanel>
+                            <StackPanel Margin="8,0,0,0">
+                                <TextBlock Text="SEED" Foreground="{StaticResource Muted}" FontSize="10" Margin="0,0,0,4" />
+                                <TextBox x:Name="SeedBox" Text="42" />
+                            </StackPanel>
+                        </UniformGrid>
+
+                        <TextBlock Text="OUTPUT FOLDER" Style="{StaticResource SectionLabel}" Margin="0,0,0,5" />
+                        <DockPanel Margin="0,0,0,15">
+                            <Button DockPanel.Dock="Right" Content="Choose" Style="{StaticResource QuietButton}" Click="BrowseOutput_Click" Margin="8,0,0,0" />
+                            <TextBox x:Name="OutputFolderBox" FontSize="11" />
+                        </DockPanel>
+
+                        <Border Background="#172235" BorderBrush="{StaticResource Border}" BorderThickness="1" CornerRadius="9" Padding="11" Margin="0,0,0,16">
+                            <StackPanel>
+                                <TextBlock Text="4 GB MODE" Foreground="{StaticResource Gold}" FontWeight="SemiBold" FontSize="11" />
+                                <TextBlock Text="Uses CPU weight offload and automatic Flash Attention. Generation time depends on the Dell's GPU, CPU, and system RAM."
+                                           Foreground="{StaticResource Muted}" FontSize="10" TextWrapping="Wrap" Margin="0,5,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <DockPanel>
+                            <Button x:Name="CancelButton" DockPanel.Dock="Right" Content="Cancel" Style="{StaticResource QuietButton}"
+                                    Click="Cancel_Click" IsEnabled="False" Margin="8,0,0,0" />
+                            <Button x:Name="GenerateButton" Content="Generate image" Style="{StaticResource PrimaryButton}"
+                                    Click="Generate_Click" />
+                        </DockPanel>
+                        <TextBlock x:Name="StatusText" Text="Choose the runtime and model files to begin." Foreground="{StaticResource Muted}"
+                                   FontSize="11" TextWrapping="Wrap" Margin="0,11,0,0" />
+                    </StackPanel>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+
+        <Grid Grid.Column="1" Margin="28">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="150" />
+            </Grid.RowDefinitions>
+            <DockPanel Grid.Row="0" Margin="0,0,0,16">
+                <Button DockPanel.Dock="Right" Content="Open output folder" Style="{StaticResource QuietButton}" Click="OpenOutput_Click" />
+                <StackPanel>
+                    <TextBlock Text="CANVAS" Style="{StaticResource SectionLabel}" />
+                    <TextBlock Text="Z-Image Turbo · local output" Foreground="{StaticResource Muted}" FontSize="12" Margin="0,4,0,0" />
+                </StackPanel>
+            </DockPanel>
+
+            <Border Grid.Row="1" Background="{StaticResource Panel}" BorderBrush="{StaticResource Border}" BorderThickness="1" CornerRadius="14" Padding="18">
+                <Grid>
+                    <TextBlock x:Name="PreviewPlaceholder" Text="Your generated image will appear here"
+                               Foreground="{StaticResource Muted}" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    <Image x:Name="PreviewImage" Stretch="Uniform" Visibility="Collapsed" />
+                </Grid>
+            </Border>
+
+            <Border Grid.Row="2" Background="{StaticResource Panel}" BorderBrush="{StaticResource Border}" BorderThickness="1" CornerRadius="12" Padding="12" Margin="0,16,0,0">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Text="RUNTIME OUTPUT" Style="{StaticResource SectionLabel}" Margin="0,0,0,8" />
+                    <TextBox x:Name="LogBox" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap"
+                             VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+                             FontFamily="Consolas" FontSize="10" Padding="8" />
+                </DockPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
